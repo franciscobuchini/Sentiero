@@ -17,7 +17,7 @@ export function SentieroIsologotipo({
       alt="Sentiero Viajes"
       width={size}
       height={size}
-      style={{ width: size, height: size }}
+      style={className ? undefined : { width: size, height: size }}
       className={`object-contain ${className}`}
     />
   )
@@ -33,16 +33,17 @@ export function SentieroLockup({
   size = 44,
 }: LockupProps) {
   const isOnDark = variant === 'light'
-  const wordmarkHeight = Math.round(size * 0.82)
 
   return (
-    <div className="inline-flex items-center gap-3">
-      <SentieroIsologotipo size={size} />
+    <div className="inline-flex max-w-full items-center gap-2.5 sm:gap-3">
+      <SentieroIsologotipo
+        size={size}
+        className="h-9 w-9 shrink-0 sm:h-11 sm:w-11"
+      />
       <img
         src={isOnDark ? wordmarkLightImg : wordmarkDarkImg}
         alt="Sentiero Viajes"
-        style={{ height: wordmarkHeight, width: 'auto' }}
-        className="object-contain"
+        className="h-7 w-auto max-w-[140px] object-contain sm:h-9 sm:max-w-none"
       />
     </div>
   )

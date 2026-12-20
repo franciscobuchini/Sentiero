@@ -20,6 +20,7 @@
     background-color: var(--color-alabaster);
     color: var(--color-ink);
     font-family: var(--font-sans);
+    scroll-padding-top: 76px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }

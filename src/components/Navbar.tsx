@@ -15,11 +15,12 @@ export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-40 border-b border-petrol/10 bg-alabaster/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3.5 lg:px-8">
+    <header className="sticky top-0 z-40 border-b border-petrol/10 bg-alabaster/95 backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 sm:py-3.5 lg:px-8">
         <a
           href="#inicio"
-          className="rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-petrol"
+          onClick={() => setMenuOpen(false)}
+          className="min-w-0 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-petrol"
         >
           <SentieroLockup size={42} />
         </a>
@@ -51,7 +52,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMenuOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg p-2 text-petrol-deep hover:bg-petrol-mist md:hidden"
+          className="inline-flex shrink-0 items-center justify-center rounded-lg p-2.5 text-petrol-deep hover:bg-petrol-mist md:hidden"
           aria-expanded={menuOpen}
           aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}
         >
@@ -60,29 +61,29 @@ export function Navbar() {
       </div>
 
       {menuOpen && (
-        <div className="border-t border-petrol/10 bg-alabaster px-6 pb-6 pt-4 md:hidden">
-          <nav className="flex flex-col gap-3" aria-label="Navegación móvil">
+        <div className="border-t border-petrol/10 bg-alabaster px-4 pb-6 pt-3 sm:px-6 md:hidden">
+          <nav className="flex flex-col divide-y divide-petrol/8" aria-label="Navegación móvil">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-lg px-3 py-2 text-base font-medium text-ink hover:bg-petrol-mist"
+                className="py-3 text-base font-medium text-ink hover:text-petrol"
               >
                 {link.label}
               </a>
             ))}
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setMenuOpen(false)}
-              className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-petrol px-5 py-3 text-sm font-semibold text-alabaster"
-            >
-              Consultar viaje
-              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </a>
           </nav>
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMenuOpen(false)}
+            className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-petrol px-5 py-3.5 text-sm font-semibold text-alabaster"
+          >
+            Consultar viaje
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
         </div>
       )}
     </header>

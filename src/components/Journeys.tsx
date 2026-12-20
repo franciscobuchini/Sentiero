@@ -41,14 +41,14 @@ const JOURNEY_PATHS = [
 
 export function Journeys() {
   return (
-    <section id="caminos" className="bg-alabaster py-20 lg:py-28">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+    <section id="caminos" className="bg-alabaster py-14 sm:py-20 lg:py-28">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end md:gap-6">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-[0.2em] text-petrol uppercase">
               Caminos para recorrer
             </p>
-            <h2 className="mt-3 font-display text-4xl font-semibold tracking-tight text-petrol-deep sm:text-5xl">
+            <h2 className="mt-3 font-display text-3xl font-semibold leading-tight tracking-tight text-petrol-deep sm:text-4xl lg:text-5xl">
               Propuestas pensadas según tu forma de viajar
             </h2>
           </div>
@@ -58,40 +58,42 @@ export function Journeys() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
+        <div className="mt-9 grid gap-6 sm:mt-12 sm:gap-8 md:grid-cols-3">
           {JOURNEY_PATHS.map((path) => (
             <article
               key={path.title}
               className="group flex flex-col overflow-hidden rounded-3xl border border-petrol/12 bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-petrol/30 hover:shadow-lg"
             >
-              <div className="relative h-60 overflow-hidden bg-petrol-deep">
+              <div className="relative h-52 overflow-hidden bg-petrol-deep sm:h-60">
                 <img
                   src={path.image}
                   alt={path.imageAlt}
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <span className="absolute left-4 top-4 rounded-full bg-petrol-deep/85 px-3.5 py-1 text-[11px] font-semibold tracking-[0.14em] text-alabaster uppercase backdrop-blur-xs">
+                <span className="absolute left-3.5 top-3.5 rounded-full bg-petrol-deep/85 px-3 py-1 text-[10px] font-semibold tracking-[0.12em] text-alabaster uppercase backdrop-blur-xs sm:left-4 sm:top-4 sm:px-3.5 sm:text-[11px] sm:tracking-[0.14em]">
                   {path.tag}
                 </span>
               </div>
 
-              <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
+              <div className="flex flex-1 flex-col justify-between p-5 sm:p-7">
                 <div>
-                  <h3 className="font-display text-2xl font-semibold text-petrol-deep">
+                  <h3 className="font-display text-2xl font-semibold leading-snug text-petrol-deep">
                     {path.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-muted">{path.description}</p>
+                  <p className="mt-2.5 text-sm leading-relaxed text-muted sm:mt-3">
+                    {path.description}
+                  </p>
                 </div>
 
-                <div className="mt-6 border-t border-petrol/10 pt-5">
+                <div className="mt-5 border-t border-petrol/10 pt-4 sm:mt-6 sm:pt-5">
                   <a
                     href={buildWhatsappUrl(path.query)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-petrol transition-colors hover:text-petrol-deep"
+                    className="inline-flex items-center gap-1.5 py-1 text-sm font-semibold text-petrol transition-colors hover:text-petrol-deep"
                   >
                     {path.cta}
-                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
                 </div>
               </div>

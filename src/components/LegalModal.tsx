@@ -32,7 +32,7 @@ export function LegalModal({ topic, onClose }: LegalModalProps) {
       onClick={onClose}
     >
       <div
-        className="w-full max-w-lg rounded-3xl border border-petrol/15 bg-white p-7 text-ink shadow-xl sm:p-8"
+        className="max-h-[90svh] w-full max-w-lg overflow-y-auto rounded-3xl border border-petrol/15 bg-white p-6 text-ink shadow-xl sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4 border-b border-petrol/10 pb-4">

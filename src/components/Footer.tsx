@@ -13,11 +13,11 @@ interface FooterProps {
 export function Footer({ onOpenLegal }: FooterProps) {
   return (
     <footer className="border-t border-white/10 bg-petrol-deep text-alabaster">
-      <div className="mx-auto max-w-6xl px-6 py-14 lg:px-8">
-        <div className="flex flex-col justify-between gap-10 md:flex-row md:items-center">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
+        <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center md:gap-10">
           <div>
-            <SentieroLockup variant="light" size={48} />
-            <p className="mt-4 font-display text-xl italic text-petrol-mist/90">
+            <SentieroLockup variant="light" size={44} />
+            <p className="mt-4 font-display text-lg italic text-petrol-mist/90 sm:text-xl">
               «Caminos que se vuelven historias».
             </p>
             <p className="mt-1.5 text-sm text-petrol-mist/65">
@@ -25,8 +25,11 @@ export function Footer({ onOpenLegal }: FooterProps) {
             </p>
           </div>
 
-          <div className="flex flex-col gap-4 sm:items-end">
-            <nav className="flex flex-wrap gap-6 text-sm text-petrol-mist/80" aria-label="Pie de página">
+          <div className="flex flex-col gap-5 md:items-end">
+            <nav
+              className="flex flex-wrap gap-x-5 gap-y-2.5 text-sm text-petrol-mist/80 sm:gap-6"
+              aria-label="Pie de página"
+            >
               <a href="#nosotros" className="hover:text-alabaster">
                 Nosotros
               </a>
@@ -74,8 +77,8 @@ export function Footer({ onOpenLegal }: FooterProps) {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-petrol-mist/55 sm:flex-row sm:items-center">
-          <p>
+        <div className="mt-8 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs leading-relaxed text-petrol-mist/55 sm:mt-10 sm:flex-row sm:items-center">
+          <p className="break-words">
             © {CURRENT_YEAR} Sentiero Viajes · {BRAND_CONTACT.whatsappDisplay} ·{' '}
             {BRAND_CONTACT.email}
           </p>
@@ -83,14 +86,14 @@ export function Footer({ onOpenLegal }: FooterProps) {
             <button
               type="button"
               onClick={() => onOpenLegal('aviso')}
-              className="hover:text-alabaster"
+              className="py-1 hover:text-alabaster"
             >
               Aviso legal
             </button>
             <button
               type="button"
               onClick={() => onOpenLegal('privacidad')}
-              className="hover:text-alabaster"
+              className="py-1 hover:text-alabaster"
             >
               Política de privacidad
             </button>

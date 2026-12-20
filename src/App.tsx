@@ -13,7 +13,7 @@ export function App() {
   const [legalTopic, setLegalTopic] = useState<LegalTopic>(null)
 
   return (
-    <div className="min-h-screen bg-alabaster text-ink">
+    <div className="min-h-screen overflow-x-clip bg-alabaster text-ink">
       <Navbar />
       <main>
         <Hero />
