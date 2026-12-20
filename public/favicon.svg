@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="56" fill="#04465C" />
+  <!-- Mountain silhouette -->
+  <path
+    d="M 14 67 L 38 45 L 49 56 L 67 34 L 83 54 L 91 45 L 108 67 L 91 54 L 81 62 L 67 45 L 55 62 L 48 53 L 38 51 Z"
+    fill="#FFFFFF"
+  />
+  <!-- White outer trail border -->
+  <path
+    d="M 35 103 C 62 94, 73 84, 52 75 C 33 67, 46 58, 86 58 C 58 60, 52 67, 68 74 C 89 83, 82 97, 57 109 Z"
+    fill="#FFFFFF"
+  />
+  <!-- Golden amber S-road -->
+  <path
+    d="M 41 105 C 67 96, 78 85, 57 76 C 39 68, 50 60, 84 58 C 56 61, 50 68, 66 75 C 86 84, 78 98, 55 108 Z"
+    fill="#FEBE04"
+  />
+  <!-- Airplane amber arc -->
+  <path
+    d="M 12 63 C 22 40, 44 31, 69 30 C 46 34, 27 44, 15 66 Z"
+    fill="#FEBE04"
+  />
+  <!-- White airplane -->
+  <path
+    d="M 72 28 L 76 26 L 73 20 L 76 19 L 83 25 L 91 22 C 94 21, 96 22, 95 24 C 95 25, 93 26, 91 27 L 83 30 L 82 38 L 79 39 L 78 31 L 74 33 L 73 36 L 71 36 L 71 31 L 69 29 Z"
+    fill="#FFFFFF"
+  />
+</svg>
