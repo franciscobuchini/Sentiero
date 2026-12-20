@@ -1,15 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-petrol-deep: #032f3e;
+  --color-petrol-deep: #032c3a;
   --color-petrol: #04465c;
-  --color-petrol-mid: #0c647e;
-  --color-petrol-soft: #26849d;
-  --color-petrol-mist: #e8f1f4;
-  --color-alabaster: #f8fafb;
-  --color-ochre: #f4b400;
-  --color-ink: #07222c;
-  --color-muted: #45606b;
+  --color-petrol-mid: #0c627c;
+  --color-petrol-mist: #e9f0f2;
+  --color-stone: #f3f1ec;
+  --color-alabaster: #faf9f6;
+  --color-ochre: #e5a400;
+  --color-ochre-bright: #febe04;
+  --color-ink: #0f242b;
+  --color-muted: #4b6169;
 
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
@@ -32,6 +33,6 @@
 
   ::selection {
     background-color: #04465c;
-    color: #f8fafb;
+    color: #faf9f6;
   }
 }
